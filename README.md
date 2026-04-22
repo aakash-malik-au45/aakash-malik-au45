@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Aakash Malik 👋
 
-<!--
-**aakash-malik-au45/aakash-malik-au45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineer | AI Quality & Testing | Full-Stack Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🔹 4+ years experience building web applications
+* 🔹 Skilled in Python, Node.js, React, and TypeScript
+* 🔹 Interested in AI systems, testing, and automation
+* 🔹 Focused on building reliable and scalable applications
+
+---
+
+## 🧠 Skills
+
+* **Languages:** JavaScript, TypeScript, Python
+* **Frontend:** React, HTML, CSS
+* **Backend:** Node.js, Express
+* **Testing:** Postman, API Testing (learning Playwright)
+* **AI Exposure:** ML-based projects, AI tools
+
+---
+
+## 📌 Projects
+
+### 🎥 AI Video Quality Testing Platform (In Progress)
+
+* Testing AI-generated video outputs
+* Evaluating quality (duration, resolution, failures)
+* Built using TypeScript + Node.js and Python(from now on)
+
+### 🤖 Automated Code Review (ML)
+
+* Built ML-based system to analyze code quality
+* Focused on improving developer productivity
+
+### 🎵 Music Streaming App
+
+* Full-stack app with API handling and UI features
+* Focused on performance and error handling
+
+---
+
+## 📫 Contact
+
+📧 [mrakashmalik@gmail.com](mailto:mrakashmalik@gmail.com)
