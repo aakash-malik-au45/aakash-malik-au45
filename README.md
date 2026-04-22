@@ -17,7 +17,7 @@
 
 * **Languages:** JavaScript, TypeScript, Python
 * **Frontend:** React, HTML, CSS
-* **Backend:** Node.js, Express
+* **Backend:** Python, Node.js, Express
 * **Testing:** Postman, API Testing (learning Playwright)
 * **AI Exposure:** ML-based projects, AI tools
 
